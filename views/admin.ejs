@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+<link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+<h2>Customer Inquiries</h2>
+<table>
+<tr><th>Name</th><th>Phone</th><th>Product</th><th>Date</th></tr>
+<% inquiries.forEach(i => { %>
+<tr>
+<td><%= i.name %></td>
+<td><%= i.phone %></td>
+<td><%= i.product %></td>
+<td><%= i.date.toDateString() %></td>
+</tr>
+<% }) %>
+</table>
+</body>
+</html>
